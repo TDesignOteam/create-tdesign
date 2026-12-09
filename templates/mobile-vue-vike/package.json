@@ -10,11 +10,11 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "tdesign-icons-vue-next": "^0.4.11",
+    "tdesign-icons-vue-next": "^0.4.12",
     "tdesign-mobile-vue": "^1.16.2",
-    "vike": "0.4.268",
-    "vike-vue": "^0.9.16",
-    "vue": "^3.5.44"
+    "vike": "0.4.271",
+    "vike-vue": "^0.9.17",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.10",
