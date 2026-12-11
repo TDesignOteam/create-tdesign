@@ -23,6 +23,6 @@
     "@rsbuild/plugin-vue-jsx": "^2.0.1",
     "@types/node": "^25.9.12",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.1"
   }
 }
