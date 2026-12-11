@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "tdesign-icons-vue-next": "^0.4.12",
-    "tdesign-mobile-vue": "^1.16.2",
+    "tdesign-mobile-vue": "^1.17.3",
     "vike": "0.4.271",
     "vike-vue": "^0.9.17",
     "vue": "^3.5.47"
