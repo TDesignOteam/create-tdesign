@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "tdesign-icons-vue-next": "^0.4.12",
-    "tdesign-vue-next": "^1.20.10",
+    "tdesign-vue-next": "^1.21.1",
     "vue": "^3.5.47",
     "vue-router": "^5.4.0"
   },
