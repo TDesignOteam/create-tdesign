@@ -12,14 +12,14 @@
   "dependencies": {
     "tdesign-icons-vue-next": "^0.4.12",
     "tdesign-mobile-vue": "^1.17.3",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
-    "@types/node": "^25.9.12",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@types/node": "^25.9.13",
+    "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1",
-    "vue-tsc": "^3.4.1"
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.4"
   }
 }

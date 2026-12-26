@@ -12,16 +12,16 @@
   "dependencies": {
     "tdesign-icons-vue-next": "^0.4.12",
     "tdesign-vue-next": "^1.20.10",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
-    "@rsbuild/core": "^2.3.8",
+    "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-babel": "^2.1.0",
     "@rsbuild/plugin-vue": "^2.0.1",
     "@rsbuild/plugin-vue-jsx": "^2.0.1",
-    "@types/node": "^25.9.12",
+    "@types/node": "^25.9.13",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.4"
   }
 }
